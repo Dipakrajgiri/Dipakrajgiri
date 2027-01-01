@@ -1,22 +1,17 @@
 <div align="center">
 
-<a href="https://dipakrajgiri.me/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Er. Dipak Raj Giri, software engineer. A house cut open, one floor per field: research, AI, software, cloud, hardware and security.">
-</picture>
-</a>
+<!-- Animated Banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,50:0A4A7C,100:0D8ABC&height=200&section=header&text=Er.%20Dipak%20Raj%20Giri&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20System%20Design%20%7C%20Cloud%20%7C%20AI%2FML%2FDL%20Research&descAlignY=60&descSize=18" />
 
-<br>
+<!-- Profile Metrics -->
+<div style="margin: 15px 0;">
+  <img src="https://komarev.com/ghpvc/?username=dipakrajgiri&label=PROFILE+VIEWS&color=0D8ABC&style=for-the-badge&labelColor=0D1117" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/dipakrajgiri?logo=github&style=for-the-badge&color=0D8ABC&labelColor=0D1117" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/dipakrajgiri?logo=github&style=for-the-badge&color=FFD700&labelColor=0D1117" alt="GitHub stars"/>
+</div>
 
-<img src="https://komarev.com/ghpvc/?username=dipakrajgiri&label=PROFILE+VIEWS&color=0f2f8c&style=for-the-badge&labelColor=14204a" alt="Profile views">
-<img src="https://img.shields.io/github/followers/dipakrajgiri?logo=github&style=for-the-badge&color=0f2f8c&labelColor=14204a" alt="GitHub followers">
-<img src="https://img.shields.io/github/stars/dipakrajgiri?logo=github&style=for-the-badge&color=ffb81f&labelColor=14204a" alt="GitHub stars">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=FFB81F&center=true&vCenter=true&width=700&lines=Backends+in+Java%2C+Node.js+and+FastAPI;MERN+and+PERN%2C+from+data+model+to+deployment;Microservices+and+hexagonal+architecture;AWS%2C+Docker+and+CI%2FCD;Language+models%2C+RAG+and+deep+learning;Registered+Computer+Engineer">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=2F62D8&center=true&vCenter=true&width=700&lines=Backends+in+Java%2C+Node.js+and+FastAPI;MERN+and+PERN%2C+from+data+model+to+deployment;Microservices+and+hexagonal+architecture;AWS%2C+Docker+and+CI%2FCD;Language+models%2C+RAG+and+deep+learning;Registered+Computer+Engineer" alt="Backends in Java, Node.js and FastAPI. MERN and PERN. Microservices. AWS, Docker and CI/CD. Language models, RAG and deep learning.">
-</picture>
+<!-- Typing Animation -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=0D8ABC&center=true&vCenter=true&width=700&lines=Backend+systems+in+Java%2C+Node.js+and+FastAPI+%F0%9F%9A%80;System+Design+%7C+Microservices+%7C+Hexagonal;Full-Stack+Development+%7C+MERN+%2B+PERN+%2B+Next.js;Cloud+and+DevOps+%7C+AWS+%2B+Docker+%2B+CI%2FCD;Studying+Deep+Learning+%26+LLMs+%F0%9F%A7%A0;Registered+Computer+Engineer+%F0%9F%8E%93" alt="Typing SVG"/>
 
 </div>
 
@@ -24,223 +19,228 @@
 
 ## 🧑‍💻 About Me
 
-I am a software engineer by work and I study AI. I build whole systems, from the data model and the API to the cloud they run on. When I learn something, I take it apart first. I do not like an abstraction until I know what it hides.
-
 ```python
 class DipakRajGiri:
     def __init__(self):
         self.name       = "Er. Dipak Raj Giri"
-        self.role       = "Associate Software Engineer, CloudTechService"
+        self.role       = "Associate Software Engineer @ CloudTechService"
         self.location   = "Kathmandu, Nepal 🇳🇵"
-        self.license    = "Registered Engineer, Nepal Engineering Council"
-        self.certified  = ["AWS Certified Cloud Practitioner"]
+        self.license    = "Registered Engineer (Nepal Engineering Council)"
+        self.certified  = "AWS Certified Cloud Practitioner"
         self.website    = "https://dipakrajgiri.me"
 
     @property
     def education(self):
         return {
-            "M.Sc." : "Informatics and Intelligent Systems Engineering, "
-                      "IOE Thapathali (full merit scholarship)",
-            "B.E."  : "Computer Engineering, Far Western University "
-                      "(batch topper, 2024)",
+            "M.Sc." : "Informatics & Intelligent Systems Engineering, IOE Thapathali",
+            "B.E."  : "Computer Engineering, Far Western University (2024)",
+            "merit" : "Full merit scholarship in both, B.E. batch topper"
         }
 
     @property
     def experience(self):
-        return [
-            ("Jun 2026 - now",      "Associate Software Engineer", "CloudTechService"),
-            ("Apr 2025 - May 2026", "DevOps Engineer",             "One Cloud Utopia"),
-            ("Jan 2025 - Mar 2025", "DevOps Intern",               "One Cloud Utopia"),
-        ]
+        return {
+            "Jun 2026 - Present"  : "Associate Software Engineer, CloudTechService",
+            "Apr 2025 - May 2026" : "DevOps Engineer, One Cloud Utopia",
+            "Jan 2025 - Mar 2025" : "DevOps Intern, One Cloud Utopia"
+        }
 
     @property
     def tech_focus(self):
         return [
-            "🧱 Backend systems: Java, Node.js, FastAPI, PostgreSQL",
-            "📐 System design: microservices, hexagonal architecture, caching, messaging",
-            "☁️ AWS architecture, containers and CI/CD",
-            "🔐 Single sign-on and authorization for multi-tenant platforms",
-            "🤖 Language models, RAG pipelines and deep learning",
+            "⚙️  Backend Systems (Java, Node.js, FastAPI)",
+            "🏗️  System Design (Microservices, Hexagonal Architecture, Messaging)",
+            "🌐 Full-Stack Web (MERN, PERN, Next.js)",
+            "☁️  Cloud & DevOps (AWS, Docker, CI/CD)",
+            "🔐 Single Sign-On & Authorization (OAuth 2.0, OpenID Connect, Keycloak)",
+            "🤖 Large Language Models & RAG Pipelines",
+            "🧠 Deep Learning & Neural Architectures"
         ]
 
     @property
     def currently(self):
         return {
-            "building"  : ["Enterprise backends", "Full stack systems on MERN and PERN"],
-            "studying"  : ["Computer vision", "Information theory", "Computational intelligence"],
-            "curious"   : ["What happens inside a language model", "Relativity and time dilation"],
-            "off_screen": ["Volleyball", "Chess", "Physics videos"],
-            "open_to"   : ["Collaborations", "Research", "Freelance projects"],
+            "learning"  : ["Transformer Internals", "Agents & MCP", "Computer Vision"],
+            "building"  : ["Enterprise Backends", "Full-Stack Systems", "Single Sign-On"],
+            "exploring" : ["Policy Engines", "Kafka & NATS", "Information Theory", "Kubernetes"],
+            "hobbies"   : ["Volleyball", "Chess", "Physics Videos"],
+            "open_to"   : ["Collaborations", "Research", "Freelance Projects"]
         }
 
     def __str__(self):
-        return "First principles first. The tool comes last."
+        return "First principles first. The tool comes last. 🚀"
 ```
-
----
-
-## 🏠 Walk Through the House
-
-My website is a house cut open. Each floor is one field, with its own projects and notes. Click a room to go in.
-
-<div align="center">
-
-<a href="https://dipakrajgiri.me/research/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/room-research-dark.svg"><img src="assets/room-research-light.svg" width="32%" alt="Research floor"></picture></a> <a href="https://dipakrajgiri.me/ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/room-ai-dark.svg"><img src="assets/room-ai-light.svg" width="32%" alt="AI floor"></picture></a> <a href="https://dipakrajgiri.me/software/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/room-software-dark.svg"><img src="assets/room-software-light.svg" width="32%" alt="Software floor"></picture></a> <a href="https://dipakrajgiri.me/cloud/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/room-cloud-dark.svg"><img src="assets/room-cloud-light.svg" width="32%" alt="Cloud floor"></picture></a> <a href="https://dipakrajgiri.me/hardware/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/room-hardware-dark.svg"><img src="assets/room-hardware-light.svg" width="32%" alt="Hardware floor"></picture></a> <a href="https://dipakrajgiri.me/security/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/room-security-dark.svg"><img src="assets/room-security-light.svg" width="32%" alt="Security floor"></picture></a>
-
-</div>
 
 ---
 
 ## 🌟 Featured Projects
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<a href="https://youtu.be/Zyj87kJm3no"><img src="assets/moodomic.webp" width="100%" alt="Moodomic demo video"></a>
-<h3>🧠 Moodomic</h3>
-Mental health platform with mood tracking, doctor consultation, and an assistant that answers from retrieved material.
-<br><br>
-<i>React · Node.js · FastAPI · MongoDB · LangChain · FAISS · DistilBERT</i>
-<br><br>
-<a href="https://youtu.be/Zyj87kJm3no">🎬 Demo</a> · <a href="https://dipakrajgiri.me/work/moodomic/">📖 Read more</a>
-</td>
-<td width="33%" valign="top">
-<a href="https://youtu.be/t6rCWoVzcE0"><img src="assets/krishigpt.webp" width="100%" alt="KrishiGPT demo video"></a>
-<h3>🌾 KrishiGPT</h3>
-Farm advisory system for Nepali farmers with chat, disease and pest checks and crop tracking. 4th overall and Best UI/UX, Hack for Nepal 2025.
-<br><br>
-<i>React · Node.js · FastAPI · LangChain · FAISS · Gemini · XGBoost</i>
-<br><br>
-<a href="https://youtu.be/t6rCWoVzcE0">🎬 Demo</a> · <a href="https://dipakrajgiri.me/work/krishigpt/">📖 Read more</a>
-</td>
-<td width="33%" valign="top">
-<a href="https://youtu.be/g1PswkPB0x8"><img src="assets/vecrosoft.webp" width="100%" alt="Vecrosoft demo video"></a>
-<h3>🌿 Vecrosoft</h3>
-Photograph a leaf and get the likely disease. Backed by a study of five CNN models, the best at 98.42% validation accuracy.
-<br><br>
-<i>TensorFlow · Keras · FastAPI · React · Node.js · MongoDB</i>
-<br><br>
-<a href="https://youtu.be/g1PswkPB0x8">🎬 Demo</a> · <a href="https://dipakrajgiri.me/work/vecrosoft/">📖 Read more</a>
-</td>
-</tr>
-</table>
-
-| Project | What it does | Tech stack | Links |
-|---|---|---|---|
-| 🏦 **DeepDefend** | Scores a bank transaction in several stages instead of trusting one model. 1st in its category, Global IME Bank Hackathon 2025 | scikit-learn · XGBoost · TensorFlow · SHAP | [📖 Read more](https://dipakrajgiri.me/work/deepdefend/) |
-| ☁️ **CloudFormation modules** | Templates for networking, load balancing, compute, IAM, databases and monitoring | CloudFormation · VPC · ALB · RDS | [💻 Code](https://github.com/Dipakrajgiri/AWS-CloudFormation-templates) · [📖 Read more](https://dipakrajgiri.me/work/cloudformation/) |
-| 🚚 **CI/CD to EC2** | Every pull request runs the real container and checks that it answers. Merging deploys it | GitHub Actions · Docker · Nginx · EC2 | [💻 Code](https://github.com/Dipakrajgiri/cpp_cicd_setup) · [📖 Read more](https://dipakrajgiri.me/work/cicd-ec2/) |
-| 🩸 **BloodStar** | Registers blood donors and reaches them in an emergency | React · Node.js · Express · PostgreSQL | [📖 Read more](https://dipakrajgiri.me/work/bloodstar/) |
-| 🌍 **Earthquake detector** | Calibrates at start and classifies shaking as none, light or severe. 4th place, Geotechnical Model Competition 2024 | Arduino · MPU6050 · C++ | [💻 Code](https://github.com/Dipakrajgiri/Earthquake-monitoring-with-arduino-uno) · [📖 Read more](https://dipakrajgiri.me/work/earthquake-detector/) |
-| 🎮 **Hearts on Boxes** | Dots and boxes for the web with a rule-based opponent. The first version was two players in C++ | JavaScript · C++ | [🕹️ Play](https://dipakrajgiri.github.io/hearts-on-boxes/) · [🎬 C++ demo](https://youtu.be/JslX66_zKTE) |
-
----
-
-## 💻 Tech Stack & Expertise
-
 <div align="center">
 
-### 🧱 Software
-
-Hexagonal architecture, microservices, design patterns, domain modeling, API design
-
-<img src="https://img.shields.io/badge/Java-0f2f8c?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/Spring%20Boot-0f2f8c?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
-<img src="https://img.shields.io/badge/Node.js-0f2f8c?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/Express-0f2f8c?style=for-the-badge&logo=express&logoColor=white" alt="Express">
-<img src="https://img.shields.io/badge/FastAPI-0f2f8c?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
-<img src="https://img.shields.io/badge/PHP-0f2f8c?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
-<img src="https://img.shields.io/badge/TypeScript-0f2f8c?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/JavaScript-0f2f8c?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
-<img src="https://img.shields.io/badge/React-0f2f8c?style=for-the-badge&logo=react&logoColor=white" alt="React">
-<img src="https://img.shields.io/badge/Next.js-0f2f8c?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/Tailwind%20CSS-0f2f8c?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-<img src="https://img.shields.io/badge/WebSockets-0f2f8c?style=for-the-badge&logo=socketdotio&logoColor=white" alt="WebSockets">
-
-### 🗄️ Data & Messaging
-
-Schema and index design, transactions, caching, event-driven messaging, idempotency
-
-<img src="https://img.shields.io/badge/PostgreSQL-0f2f8c?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/MySQL-0f2f8c?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-<img src="https://img.shields.io/badge/MongoDB-0f2f8c?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-<img src="https://img.shields.io/badge/Redis-0f2f8c?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
-<img src="https://img.shields.io/badge/DynamoDB-0f2f8c?style=for-the-badge" alt="DynamoDB">
-<img src="https://img.shields.io/badge/Kafka-0f2f8c?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka">
-<img src="https://img.shields.io/badge/NATS-0f2f8c?style=for-the-badge&logo=natsdotio&logoColor=white" alt="NATS">
-
-### 🧠 AI & Deep Learning
-
-Attention and transformers, RAG with reranking, CNNs, evaluation without leakage
-
-<img src="https://img.shields.io/badge/Python-0f2f8c?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/PyTorch-0f2f8c?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
-<img src="https://img.shields.io/badge/TensorFlow-0f2f8c?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
-<img src="https://img.shields.io/badge/scikit--learn-0f2f8c?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-<img src="https://img.shields.io/badge/LangChain-0f2f8c?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
-<img src="https://img.shields.io/badge/FAISS-0f2f8c?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS">
-<img src="https://img.shields.io/badge/pandas-0f2f8c?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
-<img src="https://img.shields.io/badge/NumPy-0f2f8c?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
-
-### ☁️ Cloud & DevOps
-
-Multi-tier VPC design, high availability, disaster recovery, deployment strategies, monitoring
-
-<img src="https://img.shields.io/badge/AWS-0f2f8c?style=for-the-badge" alt="AWS">
-<img src="https://img.shields.io/badge/CloudFormation-0f2f8c?style=for-the-badge" alt="CloudFormation">
-<img src="https://img.shields.io/badge/Docker-0f2f8c?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/GitHub%20Actions-0f2f8c?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
-<img src="https://img.shields.io/badge/Jenkins-0f2f8c?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins">
-<img src="https://img.shields.io/badge/SonarQube-0f2f8c?style=for-the-badge&logo=sonarqubeserver&logoColor=white" alt="SonarQube">
-<img src="https://img.shields.io/badge/Nginx-0f2f8c?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx">
-<img src="https://img.shields.io/badge/Linux-0f2f8c?style=for-the-badge&logo=linux&logoColor=white" alt="Linux">
-<img src="https://img.shields.io/badge/Git-0f2f8c?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/Postman-0f2f8c?style=for-the-badge&logo=postman&logoColor=white" alt="Postman">
-
-### 🔐 Security & Identity
-
-OAuth 2.0, OpenID Connect, RBAC, ABAC and ReBAC, tenant isolation, default deny, OWASP
-
-<img src="https://img.shields.io/badge/Keycloak-0f2f8c?style=for-the-badge&logo=keycloak&logoColor=white" alt="Keycloak">
-<img src="https://img.shields.io/badge/Open%20Policy%20Agent-0f2f8c?style=for-the-badge" alt="Open Policy Agent">
-<img src="https://img.shields.io/badge/JWT-0f2f8c?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT">
-<img src="https://img.shields.io/badge/OpenID%20Connect-0f2f8c?style=for-the-badge&logo=openid&logoColor=white" alt="OpenID Connect">
-
-### 🔌 Hardware
-
-Sensors, calibration and microcontrollers
-
-<img src="https://img.shields.io/badge/Arduino-0f2f8c?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
-<img src="https://img.shields.io/badge/C%2B%2B-0f2f8c?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-<img src="https://img.shields.io/badge/C-0f2f8c?style=for-the-badge&logo=c&logoColor=white" alt="C">
+| Project | Description | Tech Stack | Links |
+|---|---|---|---|
+| 🧠 **Moodomic** | Mental health platform with mood tracking, doctor consultation and an assistant that answers from retrieved material | DistilBERT · LangChain · MERN · FastAPI · RAG · FAISS | [🎬 Demo](https://youtu.be/Zyj87kJm3no) · [📖 Details](https://dipakrajgiri.me/work/moodomic/) |
+| 🌾 **KrishiGPT** | Farm advisory system with chat, disease and pest checks and crop tracking. 4th overall and Best UI/UX, Hack for Nepal 2025 | FastAPI · MERN · RAG · XGBoost · Gemini · LangChain | [🎬 Demo](https://www.youtube.com/watch?v=t6rCWoVzcE0) · [📖 Details](https://dipakrajgiri.me/work/krishigpt/) |
+| 🌿 **Vecrosoft** | Plant leaf disease detection. Compared five CNN models, MobileNetV2 was best at 98.42% validation accuracy | MERN · TensorFlow · Keras · CNN · FastAPI | [🎬 Demo](https://youtu.be/g1PswkPB0x8) · [📖 Details](https://dipakrajgiri.me/work/vecrosoft/) |
+| 🏦 **DeepDefend** | Fraud detection that scores a transaction in several stages. 1st in its category, Global IME Bank Hackathon 2025 | scikit-learn · XGBoost · TensorFlow · SHAP | [📄 Paper](https://www.researchgate.net/publication/391077791_Suspicious_Transaction_Detection_DeepDefend_a_multi-stage_detection_approach) · [📖 Details](https://dipakrajgiri.me/work/deepdefend/) |
+| ☁️ **CloudFormation Modules** | Templates for networking, load balancing, compute, IAM, databases and monitoring | CloudFormation · VPC · ALB · EC2 · RDS | [💻 Code](https://github.com/Dipakrajgiri/AWS-CloudFormation-templates) · [📖 Details](https://dipakrajgiri.me/work/cloudformation/) |
+| 🚚 **CI/CD to EC2** | Tests the running container on every pull request, then deploys on merge | GitHub Actions · Docker · Nginx · EC2 | [💻 Code](https://github.com/Dipakrajgiri/cpp_cicd_setup) · [📖 Details](https://dipakrajgiri.me/work/cicd-ec2/) |
+| 🩸 **BloodStar** | Registers blood donors and reaches them in an emergency | PERN · Express · Sequelize | [📖 Details](https://dipakrajgiri.me/work/bloodstar/) |
+| 🌍 **Earthquake Detector** | Calibrates at start and classifies shaking in three levels. 4th place, Geotechnical Model Competition 2024 | Arduino · MPU6050 · C++ | [💻 Code](https://github.com/Dipakrajgiri/Earthquake-monitoring-with-arduino-uno) · [📖 Details](https://dipakrajgiri.me/work/earthquake-detector/) |
+| 🎮 **Hearts-on-Boxes** | Classic Dots & Boxes. First a two-player game in C++, later a web version with a rule-based opponent | C++ · OOP · JavaScript | [🎬 Demo](https://youtu.be/JslX66_zKTE) · [💻 Code](https://github.com/Dipakrajgiri/Block-Games-setup) · [🕹️ Play](https://dipakrajgiri.github.io/hearts-on-boxes/) |
 
 </div>
 
 ---
 
-## 📄 Research & Writing
+## 💻 Tech Stack & Expertise
 
-**Conference papers**
+### 🧠 AI / ML / Deep Learning
 
-- **Suspicious Transaction Detection: DeepDefend, a Multi-Stage Detection Approach.** First author. Far Western University, 2025. [Read it](https://www.researchgate.net/publication/391077791_Suspicious_Transaction_Detection_DeepDefend_a_multi-stage_detection_approach)
-- **Vecrosoft: A Deep Learning-Based Web & Mobile Application for Plant Disease Detection.** Oral presentation. Far Western University with IIT Roorkee, 2025. [About the study](https://dipakrajgiri.me/work/vecrosoft/)
+<div align="center">
 
-**From my Medium**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-- [**Interest Is Not Enough**](https://medium.com/@giridipak743/interest-is-not-enough-why-hard-work-can-unlock-your-potential-but-cannot-guarantee-success-61909e3c10d2) Hard work raises your own ceiling. It does not promise you a rank, and we mostly hear from those who won.
-- [**OAuth, PKCE, and when you need what**](https://medium.com/@giridipak743/oauth-pkce-and-when-you-need-what-dea2803ff6d7) Why the code exchange has two steps, and when PKCE solves a real problem.
-- [**Your Name Doesn’t Exist in GPT’s Vocabulary**](https://medium.com/@giridipak743/your-name-doesnt-exist-in-gpt-s-vocabulary-this-is-what-actually-happens-4a50ad8f010a) I ran my own name through a tokenizer. “Dipak” is three tokens, not one, and that changes how you see a language model.
-- [**How Databases Actually Store Your Data**](https://medium.com/@giridipak743/how-databases-actually-store-your-data-a-file-level-deep-dive-a23a949f944b) What a row, a document and a key look like on disk, from heap files and B-trees to LSM trees and Parquet.
+</div>
+
+### 🌐 Frontend Development
+
+<div align="center">
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+
+</div>
+
+### ⚙️ Backend & Systems
+
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-FF6F61?style=for-the-badge&logo=apachespark&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+
+</div>
+
+### 🗄️ Databases & Vector Stores
+
+<div align="center">
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+
+</div>
+
+### ☁️ Cloud, DevOps & Tools
+
+<div align="center">
+
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![CloudFormation](https://img.shields.io/badge/CloudFormation-E7157B?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-126ED3?style=for-the-badge&logo=sonarqubeserver&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+</div>
+
+### 🏗️ System Design, Messaging & Security
+
+<div align="center">
+
+![Microservices](https://img.shields.io/badge/Microservices-0A4A7C?style=for-the-badge)
+![Hexagonal Architecture](https://img.shields.io/badge/Hexagonal_Architecture-0A4A7C?style=for-the-badge)
+![Design Patterns](https://img.shields.io/badge/Design_Patterns-0A4A7C?style=for-the-badge)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![NATS](https://img.shields.io/badge/NATS-27AAE1?style=for-the-badge&logo=natsdotio&logoColor=white)
+![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white)
+![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-EB5424?style=for-the-badge)
+![OpenID Connect](https://img.shields.io/badge/OpenID_Connect-F78C40?style=for-the-badge&logo=openid&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Open Policy Agent](https://img.shields.io/badge/Open_Policy_Agent-566366?style=for-the-badge)
+
+</div>
 
 ---
 
-## 🏆 Awards
+## 📊 GitHub Analytics
 
-- 🥇 **Global IME Bank AI/ML Hackathon 2025.** 1st in Suspicious Transaction Detection, 3rd Runner-Up overall
-- 🎨 **Hack for Nepal 2025.** 4th overall and Best UI/UX
-- 🚀 **NASA Space Apps Challenge 2024.** 1st place in Dhangadhi and Global Top 1000
-- 🌍 **Geotechnical Model Competition 2024.** 4th place
-- 🎓 **Batch topper**, B.E. Computer Engineering. Full merit scholarships for both degrees
+<div align="center">
+
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dipakrajgiri&theme=tokyonight" alt="GitHub stats"/>
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dipakrajgiri&theme=tokyonight" alt="Top languages by repository"/>
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=dipakrajgiri&theme=tokyonight&hide_border=true&background=0D1117&stroke=0D8ABC&ring=0D8ABC&fire=FF6F00&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=AAAAAA" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dipakrajgiri&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=0D8ABC&line=0D8ABC&point=FFD700" />
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-trophies.vercel.app/?username=dipakrajgiri&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7"/>
+
+</div>
+
+---
+
+## 🥇 Awards & Papers
+
+- 🥇 **Global IME Bank AI/ML Hackathon 2025:** 1st in Suspicious Transaction Detection, 3rd Runner-Up overall
+- 🎨 **Hack for Nepal 2025:** 4th overall and Best UI/UX
+- 🚀 **NASA Space Apps Challenge 2024:** 1st place in Dhangadhi and Global Top 1000
+- 🎓 **Batch Topper**, B.E. Computer Engineering, with full merit scholarships for both degrees
+- 📄 **DeepDefend**, a multi-stage approach to suspicious transaction detection. First author, conference paper, 2025
+- 📄 **Vecrosoft**, a deep learning application for plant disease detection. Conference paper, oral presentation, 2025
 
 ---
 
@@ -248,13 +248,23 @@ Sensors, calibration and microcontrollers
 
 <div align="center">
 
-<a href="https://dipakrajgiri.me"><img src="https://img.shields.io/badge/Website-c2452c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a> <a href="https://linkedin.com/in/dipak-raj-giri-970069234"><img src="https://img.shields.io/badge/LinkedIn-0f2f8c?style=for-the-badge" alt="LinkedIn"></a> <a href="https://medium.com/@giridipak743"><img src="https://img.shields.io/badge/Medium-0f2f8c?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a> <a href="https://kaggle.com/dipakrajgiri"><img src="https://img.shields.io/badge/Kaggle-0f2f8c?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a> <a href="https://youtube.com/@dipakrajgiri8813"><img src="https://img.shields.io/badge/YouTube-0f2f8c?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a> <a href="mailto:giridipak743@gmail.com"><img src="https://img.shields.io/badge/Gmail-0f2f8c?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a> <a href="https://fb.com/dipak.rajgiri.393"><img src="https://img.shields.io/badge/Facebook-0f2f8c?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a> <a href="https://instagram.com/giridipak743/"><img src="https://img.shields.io/badge/Instagram-0f2f8c?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+[![Website](https://img.shields.io/badge/Website-0D8ABC?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dipakrajgiri.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dipak-raj-giri-970069234)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@giridipak743)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/dipakrajgiri)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@dipakrajgiri8813)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:giridipak743@gmail.com)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://fb.com/dipak.rajgiri.393)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/giridipak743/)
 
-<br>
+</div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img src="assets/footer-light.svg" width="100%" alt="The idea comes first. A language or a tool is only where I write it down.">
-</picture>
+---
+
+<div align="center">
+
+> *"The best way to predict the future is to invent it."* — Alan Kay
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D8ABC,50:0A4A7C,100:0D1B2A&height=120&section=footer"/>
 
 </div>
